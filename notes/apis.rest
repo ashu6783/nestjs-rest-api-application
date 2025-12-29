@@ -1,0 +1,41 @@
+http://localhost:3000
+
+###
+
+POST http://localhost:3000/api/register
+Content-Type: application/json
+
+{
+  "name": "ashutosh",
+  "email":"ashu4@gmail.com",
+  "password": "Ashu12342@"
+}
+
+###
+POST http://localhost:3000/api/login
+Content-Type: application/json
+
+{
+  "email":"ashu4@gmail.com",
+  "password": "Ashu12342@"
+}
+
+###
+POST http://localhost:3000/api/notes
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc0VtYWlsIjoiYXNodTRAZ21haWwuY29tIiwic3ViIjo2LCJpYXQiOjE3NjcwMTAyMDIsImV4cCI6MTc2NzAxMzgwMn0.uigbu9uVEUkZt6JphtNMjOqlHBdxwPC1labo9g8O4CM
+Content-Type: application/json
+
+{
+  "title": "My third note",
+  "body": "This is the third note."
+}
+
+###
+GET http://localhost:3000/api/notes
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc0VtYWlsIjoiYXNodTRAZ21haWwuY29tIiwic3ViIjo2LCJpYXQiOjE3NjcwMTAyMDIsImV4cCI6MTc2NzAxMzgwMn0.uigbu9uVEUkZt6JphtNMjOqlHBdxwPC1labo9g8O4CM
+Content-Type: application/json
+
+###
+GET http://localhost:3000/api/notes/3
+
+
